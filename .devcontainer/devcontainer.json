@@ -1,0 +1,16 @@
+{
+"name": "DeepSeek Rebuild + Security + Copilot",
+  "image": "mcr.microsoft.com/devcontainers/universal:linux",
+  "features": {
+    "ghcr.io/devcontainers/features/github-cli:1": {}
+  },
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "GitHub.copilot",
+        "GitHub.copilot-chat"
+      ]
+    }
+  },
+  "postCreateCommand": "bash .devcontainer/rebuild.sh deepseek_output.json"
+}
